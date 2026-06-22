@@ -1,10 +1,12 @@
-# DR-PGP-Public-Key
+# Secure Communication / Comunicazioni Sicure
 
-There is only one file in this repository and that is the one you are reading: my PGP public key.
+**Italiano**
+Se desideri inviarmi un'email in modo sicuro, puoi utilizzare il mio indirizzo Tutanota: [davideriboli@keemail.me](mailto:davideriboli@keemail.me).
+In alternativa, puoi utilizzare la mia **chiave pubblica PGP** riportata qui sotto per crittografare i messaggi e i file destinati a me prima di inviarli. Se non sai cos'è PGP o come funziona, puoi dare un'occhiata a [questa guida](https://proton.me/blog/it/what-is-pgp-encryption). Personalmente, per gestire chiavi e file PGP su Windows utilizzo [WinGPG](https://scand.com/products/wingpg/).
 
-If you don't know what it is, take a look [here](https://proton.me/blog/it/what-is-pgp-encryption). If you know what it is, you also know what to do.
-
-Actually, my choice to manage PGP texts and files under Windows is [WinGPG](https://scand.com/products/wingpg/).
+**English**
+If you wish to send me a secure email, you can use my Tutanota address: [davideriboli@keemail.me](mailto:davideriboli@keemail.me).
+Alternatively, you can use my **PGP public key** provided below to encrypt messages and files intended for me before sending them. If you don't know what PGP is or how it works, you can take a look [here](https://proton.me/blog/it/what-is-pgp-encryption). Personally, to manage PGP keys and files on Windows I use [WinGPG](https://scand.com/products/wingpg/).
 
 ---
 
